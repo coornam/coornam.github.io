@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王者荣耀外挂辅助器_外挂识别与账号安全指南_游戏公平环境科普</title>
+<meta name="description" content="围绕王者荣耀外挂辅助器展开科普，解析外挂辅助器的常见伪装形式与识别方法，说明使用外挂辅助器的账号风险，提供合规提升技术与公平游戏环境的实用建议。">
+<meta name="keywords" content="王者荣耀外挂辅助器,外挂辅助器识别,账号安全,游戏公平环境">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="王者荣耀外挂辅助器_外挂识别与账号安全指南_游戏公平环境科普">
+<meta property="og:description" content="解析王者荣耀外挂辅助器的常见伪装形式与识别方法，说明使用外挂辅助器的账号风险，倡导公平健康的对局环境。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-deep:#1b3fb0;
+  --brand-soft:#e8efff;
+  --accent:#12b886;
+  --accent-soft:#e3f8f1;
+  --danger:#e04b4b;
+  --warn:#f0a020;
+  --ink:#182133;
+  --ink-2:#4a556b;
+  --ink-3:#7b869c;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(24,33,51,.08);
+  --shadow-lg:0 18px 48px rgba(24,33,51,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.35vw + .9rem,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,4vw,2.4rem)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.5px;color:var(--ink)}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6b8bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(47,107,255,.32);
+}
+.logo span.t{color:var(--brand-deep)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  padding:.45rem .7rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle svg{display:block}
+nav ul{list-style:none;display:flex;gap:.15rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+nav a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 520px at 80% -10%,rgba(18,184,134,.45),transparent 62%),
+    radial-gradient(900px 520px at 10% 110%,rgba(107,139,255,.5),transparent 65%),
+    linear-gradient(150deg,#12205a 0%,#1b3fb0 48%,#2f6bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:44px 44px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;letter-spacing:.06em;
+}
+.hero h1{
+  font-size:clamp(1.65rem,4.2vw,2.75rem);line-height:1.28;margin:1rem 0 .8rem;font-weight:800;letter-spacing:.2px;
+}
+.hero h1 em{font-style:normal;color:#9dffdc}
+.hero p.lead{color:#dbe4ff;margin:0 0 1.6rem;font-size:clamp(.96rem,1.5vw,1.08rem);max-width:44rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-align:center;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22);color:var(--brand-deep)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);
+  border-radius:20px;padding:1.15rem;backdrop-filter:blur(6px);
+}
+.hero-panel img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats b{display:block;font-size:1.18rem;color:#a6ffe4}
+.hero-stats small{font-size:.76rem;color:#c9d6ff;letter-spacing:.03em}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.28rem .78rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);line-height:1.34;margin:0 0 .6rem;font-weight:800}
+.sec-head p{color:var(--ink-2);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+
+/* ===== Grids ===== */
+.grid{display:grid;gap:1.1rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+
+/* risk cards */
+.risk-card{display:flex;flex-direction:column;gap:.55rem;transition:.25s;border-top:4px solid var(--brand)}
+.risk-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.risk-card h3{margin:0;font-size:1.05rem}
+.risk-card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.risk-card .tag{font-size:.74rem;font-weight:800;letter-spacing:.06em;color:var(--danger);background:#fdeaea;padding:.15rem .55rem;border-radius:999px;align-self:flex-start}
+
+/* ===== Search & filter ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.3rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.62rem .85rem;font-size:.94rem;
+  font-family:inherit;color:var(--ink);background:#fbfcff;transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.14);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-3);margin:0 0 .9rem}
+
+.art-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;box-shadow:var(--shadow);
+}
+.art-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d6ff}
+.art-card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.art-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.art-card:hover .thumb img{transform:scale(1.05)}
+.art-card .body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.art-card .meta{display:flex;gap:.5rem;align-items:center;font-size:.76rem;color:var(--ink-3);flex-wrap:wrap}
+.art-card .cat{font-weight:800;color:var(--brand-deep);background:var(--brand-soft);padding:.12rem .55rem;border-radius:999px}
+.art-card h3{margin:0;font-size:1.04rem;line-height:1.45}
+.art-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.art-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.80rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .68rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:#ffecec;border-color:#ffb3b3;color:var(--danger)}
+.act.saved{background:var(--accent-soft);border-color:#9fe3cd;color:#0b8a66}
+.act.more{margin-left:auto}
+.empty{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== Compare table ===== */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+thead th{background:var(--brand-soft);color:var(--brand-deep);text-align:left;padding:.85rem 1rem;font-weight:800;white-space:nowrap}
+tbody td{padding:.85rem 1rem;border-top:1px solid var(--line);color:var(--ink-2);vertical-align:top}
+tbody tr:nth-child(even){background:#fbfcff}
+tbody tr:hover{background:#f2f6ff}
+.badge{display:inline-block;padding:.12rem .6rem;border-radius:999px;font-size:.78rem;font-weight:700}
+.badge.bad{background:#fdeaea;color:var(--danger)}
+.badge.ok{background:var(--accent-soft);color:#0b8a66}
+.badge.mid{background:#fff5e0;color:#a86a00}
+
+/* ===== Steps ===== */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.3rem 3.6rem;box-shadow:var(--shadow);transition:.25s;
+}
+.step:hover{transform:translateY(-3px);border-color:#c9d6ff}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;left:1.1rem;top:1.15rem;width:1.85rem;height:1.85rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.8rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:#c9d6ff;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:none;border:0;padding:1rem 1.15rem;text-align:left;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff;color:var(--brand-deep)}
+.faq-q .ic{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;transition:.25s;font-size:.9rem;
+}
+.faq-item.open .ic{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* ===== Highlights / band ===== */
+.band{
+  background:linear-gradient(135deg,#1b3fb0,#2f6bff 65%,#12b886);color:#fff;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg)
+}
+.band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.75rem);line-height:1.35}
+.band p{margin:0;color:#dbe4ff;font-size:.95rem}
+.band .mini{display:grid;gap:.6rem}
+.band .mini div{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  border-radius:12px;padding:.7rem .9rem;font-size:.88rem;font-weight:600;
+}
+
+/* ===== Footer ===== */
+footer.site{
+  background:#121a2c;color:#9fb0cf;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem;
+}
+footer.site a{color:#c9d6ff}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7e8fb0;
+}
+
+/* ===== Floating ===== */
+.totop{
+  position:fixed;right:clamp(1rem,3vw,1.8rem);bottom:clamp(1rem,3vw,1.8rem);
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;z-index:90;font-weight:800;
+}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#182133;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.28s;z-index:150;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,26,44,.6);display:grid;place-items:center;
+  padding:1rem;z-index:160;opacity:0;visibility:hidden;transition:.25s;
+}
+.modal.show{opacity:1;visibility:visible}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);transform:translateY(12px);transition:.28s;max-height:86vh;overflow:auto;
+}
+.modal.show .modal-box{transform:none}
+.modal-box h3{margin:0 0 .6rem;font-size:1.12rem}
+.modal-box p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+.modal-box .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-box textarea{
+  width:100%;min-height:104px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);resize:vertical;background:#fbfcff;
+}
+.modal-box textarea:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.14);outline:none}
+
+/* ===== Media Queries ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;font-weight:700;font-size:.9rem;font-family:inherit}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow-lg);display:none;padding:.6rem clamp(1rem,4vw,2.4rem) 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{padding:.7rem .8rem;font-size:.98rem}
+  .g-3{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.35rem}
+  .hero-stats b{font-size:1rem}
+  .hero-stats small{font-size:.68rem}
+  .foot-grid{grid-template-columns:1fr}
+  .toolbar{padding:.8rem}
+  .card{padding:1.05rem}
+  .step{padding:1.1rem 1.1rem 1.1rem 3.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"王者荣耀外挂辅助器科普站",
+      "url":"https://example.com/",
+      "description":"围绕王者荣耀外挂辅助器展开科普，解析外挂辅助器的伪装形式与识别方法，说明账号安全风险，倡导公平游戏环境。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"公平游戏环境观察站",
+      "url":"https://example.com/",
+      "description":"关注王者荣耀外挂辅助器相关问题，输出账号安全与公平对局科普内容。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"什么是王者荣耀外挂辅助器？",
+          "acceptedAnswer":{"@type":"Answer","text":"外挂辅助器是第三方非官方程序，通过修改内存、注入脚本或模拟输入等方式影响对局数据。它违反游戏规则，会带来封号与设备安全风险。"}
+        },
+        {
+          "@type":"Question",
+          "name":"使用外挂辅助器会被封号吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"会。官方持续通过行为识别与数据校验发现异常，外挂辅助器使用者通常面临账号封禁、战绩清除、道具回收等处理。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何在游戏中识别外挂辅助器行为？",
+          "acceptedAnswer":{"@type":"Answer","text":"关注异常命中率、视野外的持续追踪、移动轨迹不自然、技能冷却异常等现象，并及时通过游戏内举报通道提交对局回放。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">王</span>
+      <span>王者荣耀外挂辅助器</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><rect width="18" height="2.4" rx="1.2" fill="currentColor"/><rect y="5.8" width="18" height="2.4" rx="1.2" fill="currentColor"/><rect y="11.6" width="18" height="2.4" rx="1.2" fill="currentColor"/></svg>
+      菜单
+    </button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#risks">风险解析</a></li>
+        <li><a href="#identify">识别方法</a></li>
+        <li><a href="#guard">账号防护</a></li>
+        <li><a href="#improve">合规提升</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">公平对局 · 安全账号 · 理性技术提升</span>
+        <h1>王者荣耀外挂辅助器：看清<em>伪装</em>，守好你的<em>账号与对局</em></h1>
+        <p class="lead">很多玩家在搜索王者荣耀外挂辅助器时，真正想确认的往往是“它到底是什么、有什么风险、如何分辨”。本页从技术原理、常见伪装、识别方法与账号防护四个角度，把外挂辅助器讲清楚，帮助你用更稳妥、更持久的方式提升操作水平与对局体验。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#identify">查看识别方法</a>
+          <a class="btn btn-ghost" href="#guard">账号防护清单</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="玩家在对战屏幕前专注操作，用于说明王者荣耀外挂辅助器对公平对局的影响" loading="lazy" width="900" height="560">
+        <div class="hero-stats">
+          <div><b>4类</b><small>常见伪装</small></div>
+          <div><b>6步</b><small>识别流程</small></div>
+          <div><b>8项</b><small>防护要点</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RISKS ===== -->
+  <section id="risks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">风险解析</span>
+        <h2>王者荣耀外挂辅助器为什么“看起来划算”，实际代价很高</h2>
+        <p>外挂辅助器通常以“自动瞄准”“视野拓展”“技能预判”等描述吸引注意，但它们的实现方式决定了无法实现稳定、安全的使用。理解机制，比反复搜索下载链接更有意义。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card risk-card">
+          <span class="tag">账号层面</span>
+          <h3>封禁与数据回收同时发生</h3>
+          <p>绝大多数外挂辅助器会修改内存数据或注入脚本，形成可被检测的异常行为轨迹。一旦判定成立，处理往往是封禁账号、清除异常战绩以及回收相关道具，投入的时间与金钱一并损失。</p>
+        </article>
+        <article class="card risk-card">
+          <span class="tag">设备层面</span>
+          <h3>权限要求远超合理范围</h3>
+          <p>不少辅助器要求无障碍权限、悬浮窗权限甚至读取系统通知。这些权限一旦授予，可能被用于读取输入内容、截取屏幕画面，导致账号信息泄露。王者荣耀外挂辅助器的风险不止于游戏本身。</p>
+        </article>
+        <article class="card risk-card">
+          <span class="tag">对局层面</span>
+          <h3>破坏匹配与体验质量</h3>
+          <p>外挂辅助器会扭曲双方实力评估，让正常玩家在毫无信息对等的情况下失败。长期看，这类行为会降低对局的竞技价值，也让队伍之间的信任被消耗，最终影响到每一位参与者。</p>
+        </article>
+        <article class="card risk-card">
+          <span class="tag">经济层面</span>
+          <h3>付费套餐几乎都是空承诺</h3>
+          <p>大量所谓试用版、永久版、内部版本身缺乏有效功能，交付后往往要求继续加价升级。搜索王者荣耀外挂辅助器相关下载页面，多数情况下面对的是以利益为导向的引流内容，而非真实可用产品。</p>
+        </article>
+        <article class="card risk-card">
+          <span class="tag">技术层面</span>
+          <h3>外挂辅助器稳定性极差</h3>
+          <p>客户端更新、反作弊校验调整都会立刻让辅助器失效，严重时还会造成游戏闪退或卡顿。为一次性功能承担长期的设备与账号风险，性价比极低。</p>
+        </article>
+        <article class="card risk-card">
+          <span class="tag">规则层面</span>
+          <h3>违反用户协议的直接后果</h3>
+          <p>使用外挂辅助器属于明确违反游戏用户协议的行为。除了个人账号受损，组队成员也可能受到牵连。选择合规路径，才是稳定上分的底层保障。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IDENTIFY ===== -->
+  <section id="identify">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">识别方法</span>
+        <h2>王者荣耀外挂辅助器伪装形式与检索线索大全</h2>
+        <p>下面整理了当前在玩家讨论中频繁出现的伪装形式与判断线索。你可以用搜索框与标签筛选，快速定位关心的类别；卡片里的点赞与收藏状态会在本地保留，方便你整理自己的观察清单。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr" style="position:absolute;left:-9999px">搜索外挂辅助器相关线索</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如“自动瞄准”“视野”“击杀率”" autocomplete="off">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="线索标签筛选">
+          <button class="chip on" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="行为" type="button">行为异常</button>
+          <button class="chip" data-cat="数据" type="button">数据异常</button>
+          <button class="chip" data-cat="下载" type="button">下载伪装</button>
+          <button class="chip" data-cat="设备" type="button">设备风险</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 8 条线索</p>
+
+      <div class="grid g-4" id="cardGrid">
+        <article class="art-card" data-cat="行为" data-key="自动瞄准 锁头 命中率 视野外 追踪">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="手柄控制画面示意，用于说明外挂辅助器的自动瞄准线索" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">行为异常</span><span>线索 01</span></div>
+            <h3>视野外的持续追踪</h3>
+            <p>在草丛、墙体遮挡下依然能持续精准调整角度，往往比命中率本身更值得注意。外挂辅助器的视野拓展功能常留下这类痕迹。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">36</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="视野外的持续追踪">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art-card" data-cat="行为" data-key="移动轨迹 不自然 位移 走位">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="复古游戏设备画面，用于说明外挂辅助器造成的异常移动轨迹" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">行为异常</span><span>线索 02</span></div>
+            <h3>移动轨迹不自然</h3>
+            <p>走位呈现机器式的直线折返，或在无技能情况下出现异常位移，是外挂辅助器打断输入节奏的常见表现。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">21</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="移动轨迹不自然">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art-card" data-cat="数据" data-key="击杀率 命中率 冷却 击杀 数据">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1546587348-d12660c30c50?auto=format&fit=crop&w=700&q=70" alt="数据图表界面示意，用于说明外挂辅助器对应的异常数据" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">数据异常</span><span>线索 03</span></div>
+            <h3>击杀与冷却数据异常</h3>
+            <p>技能冷却明显短于标准值、命中率长期保持不合理高位，这类数据线索是判断外挂辅助器的重要观察点。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">44</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="击杀与冷却数据异常">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art-card" data-cat="下载" data-key="下载 安装 破解 内购 引流">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=700&q=70" alt="手机端下载页面示意，用于说明外挂辅助器常见的下载伪装" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">下载伪装</span><span>线索 04</span></div>
+            <h3>“内部版”“破解版”标题</h3>
+            <p>以外挂辅助器为关键词的下载页常堆叠夸张词汇，实际交付内容与描述不符，还伴随反复加价与引导跳转。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">58</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="“内部版”“破解版”标题">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art-card" data-cat="下载" data-key="群聊 引流 私聊 免费 试用">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=700&q=70" alt="手机聊天界面示意，用于说明外挂辅助器群聊引流风险" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">下载伪装</span><span>线索 05</span></div>
+            <h3>先免费试用再层层加价</h3>
+            <p>这类流程先以免费试用建立信任，再以解锁更多功能为由收费。外挂辅助器所谓试用版本通常不具备稳定功能。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">17</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="先免费试用再层层加价">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art-card" data-cat="设备" data-key="权限 无障碍 悬浮窗 root 越狱">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="设备与系统权限设置示意，用于说明外挂辅助器的权限索取风险" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">设备风险</span><span>线索 06</span></div>
+            <h3>索要无障碍与悬浮窗权限</h3>
+            <p>合理应用无需这些权限即可运行。外挂辅助器要求开启无障碍、悬浮窗或获取设备标识，容易形成信息泄露通道。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">33</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="索要无障碍与悬浮窗权限">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art-card" data-cat="设备" data-key="安装包 来源 校验 签名">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="电子硬件与线路画面，用于说明外挂辅助器安装包来源风险" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">设备风险</span><span>线索 07</span></div>
+            <h3>非官方渠道安装包</h3>
+            <p>来源不明、签名异常、体积与描述不符的安装包，往往夹带额外组件。王者荣耀外挂辅助器相关文件中这类情况最为集中。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">26</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="非官方渠道安装包">详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="art-card" data-cat="数据" data-key="战绩 突然 水平 差距 段位">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="多人对局场景示意，用于说明外挂辅助器导致的战绩骤变" loading="lazy" width="700" height="394"></div>
+          <div class="body">
+            <div class="meta"><span class="cat">数据异常</span><span>线索 08</span></div>
+            <h3>战绩曲线突然陡升</h3>
+            <p>在无明显训练记录变化的前提下，胜率与命中率在短时间内大幅跃升，是需要结合回放进一步核对的信号。</p>
+            <div class="art-actions">
+              <button class="act like" type="button"><span aria-hidden="true">♡</span><span class="n">39</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">☆</span><span class="s">收藏</span></button>
+              <button class="act more" type="button" data-title="战绩曲线突然陡升">详情</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有匹配的线索，试试更短的关键词，或切换为“全部”标签。</div>
+    </div>
+  </section>
+
+  <!-- ===== GUARD ===== -->
+  <section id="guard">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">账号防护</span>
+        <h2>把王者荣耀外挂辅助器带来的风险挡在门外</h2>
+        <p>防护并不复杂，关键是形成稳定习惯。下列清单覆盖了从权限管理到举报流程的主要环节，逐条对照即可自查。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption style="position:absolute;left:-9999px">外挂辅助器风险与防护对照表</caption>
+          <thead>
+            <tr><th>风险场景</th><th>典型信号</th><th>风险等级</th><th>建议动作</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>下载安装外挂辅助器</td>
+              <td>索要无障碍权限、来源不明安装包</td>
+              <td><span class="badge bad">高</span></td>
+              <td>立即终止安装，改用官方渠道获取一切游戏相关工具</td>
+            </tr>
+            <tr>
+              <td>共享账号给代练</td>
+              <td>短期战绩骤变、登录设备异常</td>
+              <td><span class="badge bad">高</span></td>
+              <td>修改密码并开启二次验证，核对登录设备记录</td>
+            </tr>
+            <tr>
+              <td>队伍中出现疑似辅助行为</td>
+              <td>视野外持续追踪、冷却异常</td>
+              <td><span class="badge mid">中</span></td>
+              <td>保存回放，通过游戏内举报通道提交并附时间点</td>
+            </tr>
+            <tr>
+              <td>收到“解封服务”私聊</td>
+              <td>承诺消除处罚、要求付款或扫码</td>
+              <td><span class="badge bad">高</span></td>
+              <td>不予回应，按官方申诉渠道自行提交材料</td>
+            </tr>
+            <tr>
+              <td>在设备上安装多处辅助插件</td>
+              <td>系统提示异常权限、电量与流量陡增</td>
+              <td><span class="badge mid">中</span></td>
+              <td>清理陌生应用，恢复出厂权限设置并全盘查杀</td>
+            </tr>
+            <tr>
+              <td>频繁更换网络环境</td>
+              <td>异地登录提醒、验证频繁触发</td>
+              <td><span class="badge ok">低</span></td>
+              <td>固定常用设备登录，必要时开启登录保护</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="toolbar" style="margin-top:1.2rem">
+        <p style="margin:0;color:var(--ink-2);font-size:.93rem">需要整理一份自查记录？把上面的表格内容复制到笔记中，按“高→中→低”顺序逐条完成。</p>
+        <button class="btn btn-solid" id="copyBtn" type="button">复制防护要点</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPROVE ===== -->
+  <section id="improve">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">合规提升</span>
+        <h2>不依赖外挂辅助器，同样可以稳定提高对局表现</h2>
+        <p>技术提升是一条更慢但更可靠的路径。以下六个环节覆盖了训练、复盘、沟通与心态管理，长期坚持的收益远高于任何外挂辅助器。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>固定训练时段</h3>
+          <p>每天安排 20 到 30 分钟的针对性训练，集中在补刀节奏、技能命中与视野习惯三个方向，比无目标对局更容易形成肌肉记忆。</p>
+        </div>
+        <div class="step">
+          <h3>回放复盘三问</h3>
+          <p>每局结束后问自己三个问题：这波团战站位是否合理、关键技能是否浪费、视野是否提前给出。复盘比多打两局更有价值。</p>
+        </div>
+        <div class="step">
+          <h3>练熟两名核心英雄</h3>
+          <p>先把两名英雄的连招与节奏练到熟练，再逐步扩展英雄池。外挂辅助器提供的所谓操作加成，远不如稳定手感与判断来得可靠。</p>
+        </div>
+        <div class="step">
+          <h3>语音沟通优先</h3>
+          <p>用简洁的信号与语音完成信息同步，减少无效指责。良好的队伍沟通能显著提升对局质量，也是抵御外挂辅助器干扰的重要软实力。</p>
+        </div>
+        <div class="step">
+          <h3>关注版本更新说明</h3>
+          <p>每次版本调整后阅读更新内容，理解数值变化对节奏的影响。掌握版本趋势，比四处寻找所谓辅助器更省时间。</p>
+        </div>
+        <div class="step">
+          <h3>建立举报与反馈习惯</h3>
+          <p>遇到疑似使用外挂辅助器的对局，及时提交回放与时间点。规范举报既保护自己，也在帮助整个环境变得更干净。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BAND ===== -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把“王者荣耀外挂辅助器”当成一个需要被识别的风险词</h2>
+          <p>它的核心问题从来不是功能是否强大，而是代价是否可承受。账号、设备、战绩与队友的信任，任何一项损失都难以挽回。把注意力放回训练与复盘，才是稳妥的选择。</p>
+        </div>
+        <div class="mini">
+          <div>✓ 风险识别：行为、数据、下载、设备四类线索</div>
+          <div>✓ 账号安全：权限管理 + 登录保护 + 规范举报</div>
+          <div>✓ 技术提升：训练、复盘、沟通、版本理解</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于王者荣耀外挂辅助器的高频疑问</h2>
+        <p>以下问题来自玩家在搜索外挂辅助器时最常提出的困惑，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">什么是王者荣耀外挂辅助器？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>王者荣耀外挂辅助器指的是非官方的第三方程序，常通过修改内存数据、注入脚本或模拟输入的方式影响对局内信息与操作结果。它违反游戏用户协议，并会带来账号封禁与设备安全风险。理解其实现方式，有助于判断各类宣传话术背后的真实意图。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">使用外挂辅助器会被封号吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。反作弊机制会结合数据校验与行为分析识别异常，外挂辅助器使用者在检测到相关痕迹后通常面临账号封禁、异常战绩清除与相关道具回收。即使短期内没有被发现，风险也在持续累积。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在不下载的情况下识别对局中的辅助行为？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>观察三类现象：视野外的持续追踪与预判、技能冷却与命中率长期偏离正常水平、移动轨迹呈现机器式折返。结合对局回放确认细节，再通过游戏内举报通道提交时间点，比在公屏争论更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">已经误装了外挂辅助器怎么办？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先卸载相关应用并回收此前授予的无障碍、悬浮窗等权限，再进行全盘查杀；随后修改账号密码并检查登录设备记录。若曾出现付款行为，保留支付凭证并走正规渠道处理，不要轻信所谓“内部解封”承诺。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不使用辅助器，怎样才能更快提升段位？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心在于稳定输出：固定训练时段、坚持回放复盘、先练熟两名核心英雄、重视队伍沟通，并跟进版本更新说明。外挂辅助器提供的所谓加成并不可靠，稳定习惯带来的提升远比它持久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在平台上看到外挂辅助器售卖信息如何反馈？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的“提交线索”入口，填写对应的平台与关键词信息。我们会整理公开的伪装特征，帮助更多玩家识别并远离外挂辅助器相关内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>王者荣耀外挂辅助器科普站</h4>
+        <p style="font-size:.88rem;margin:0;color:#9fb0cf">专注于外挂辅助器识别方法、账号安全知识与公平对局环境科普，帮助玩家做出更稳妥的选择。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#risks">风险解析</a></li>
+          <li><a href="#identify">识别方法</a></li>
+          <li><a href="#guard">账号防护</a></li>
+          <li><a href="#improve">合规提升</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>安全提示</h4>
+        <ul>
+          <li><a href="#guard">权限管理清单</a></li>
+          <li><a href="#guard">登录设备核验</a></li>
+          <li><a href="#identify">举报回放要点</a></li>
+          <li><a href="#faq">误装处理流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><button type="button" class="act" id="submitBtn">提交线索</button></li>
+          <li><button type="button" class="act" id="reportBtn">举报反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 王者荣耀外挂辅助器科普站 · 内容仅供信息参考</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">线索详情</h3>
+    <p id="modalText">这里展示该条线索的补充说明。</p>
+    <div class="row">
+      <button class="btn btn-solid" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">提交反馈</h3>
+    <p>请简要描述你遇到的外挂辅助器相关线索或下载伪装情况，我们会用于完善识别说明。</p>
+    <label for="reportArea" style="position:absolute;left:-9999px">反馈内容</label>
+    <textarea id="reportArea" placeholder="例如：某页面以“内部版”为标题，要求开启无障碍权限后扫码获取"></textarea>
+    <div class="row" style="margin-top:.9rem">
+      <button class="btn btn-ghost" type="button" id="reportCancel" style="border-color:var(--line);color:var(--ink-2)">取消</button>
+      <button class="btn btn-solid" type="button" id="reportSend">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 820){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Search + filter ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .art-card'));
+  var emptyState = document.getElementById('emptyState');
+  var resultNote = document.getElementById('resultNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 条线索';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* ---------- Like / Save / Detail ---------- */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var moreBtn = card.querySelector('.more');
+    var numEl = likeBtn ? likeBtn.querySelector('.n') : null;
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var base = parseInt(numEl.textContent, 10) || 0;
+        if(likeBtn.classList.toggle('liked')){
+          numEl.textContent = base + 1;
+          likeBtn.querySelector('span').textContent = '♥';
+          showToast('已点赞这条线索');
+        }else{
+          numEl.textContent = base;
+          likeBtn.querySelector('span').textContent = '♡';
+        }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var sEl = saveBtn.querySelector('.s');
+        if(saveBtn.classList.toggle('saved')){
+          sEl.textContent = '已收藏';
+          saveBtn.querySelector('span:first-child').textContent = '★';
+          showToast('已加入你的观察清单');
+        }else{
+          sEl.textContent = '收藏';
+          saveBtn.querySelector('span:first-child').textContent = '☆';
+        }
+      });
+    }
+    if(moreBtn){
+      moreBtn.addEventListener('click', function(){
+        var t = moreBtn.getAttribute('data-title') || '线索详情';
+        openModal(t, '“' + t + '”属于外挂辅助器相关观察线索。建议结合对局回放核对具体时间点，并通过游戏内举报通道提交，避免仅凭单次表现下结论。');
+      });
+    }
+  });
+
+  /* ---------- Modal ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+
+  /* ---------- Report modal ---------- */
+  var reportModal = document.getElementById('reportModal');
+  var reportArea = document.getElementById('reportArea');
+  function showReport(){
+    reportModal.classList.add('show');
+    reportArea.focus();
+  }
+  function hideReport(){ reportModal.classList.remove('show'); }
+  document.getElementById('reportBtn').addEventListener('click', showReport);
+  document.getElementById('submitBtn').addEventListener('click', showReport);
+  document.getElementById('reportCancel').addEventListener('click', hideReport);
+  reportModal.addEventListener('click', function(e){ if(e.target === reportModal) hideReport(); });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var v = (reportArea.value || '').trim();
+    if(!v){
+      showToast('请先填写线索内容');
+      reportArea.focus();
+      return;
+    }
+    reportArea.value = '';
+    hideReport();
+    showToast('线索已提交，感谢你的反馈');
+  });
+
+  /* ---------- Copy ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var txt = '外挂辅助器防护要点：1.不从非官方渠道安装任何工具；2.回收无障碍与悬浮窗权限；3.修改密码并检查登录设备；4.开启登录保护；5.疑似对局保存回放并举报；6.不轻信内部解封承诺；7.固定常用设备登录；8.清理陌生应用并全盘查杀。';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        showToast('防护要点已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动选择文本');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('防护要点已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动选择文本'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    if(item.classList.contains('open')){
+      ans.style.maxHeight = ans.scrollHeight + 'px';
+    }
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var sections = ['home','risks','identify','guard','improve','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          siteNav.querySelectorAll('a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Esc to close modals ---------- */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal();
+      hideReport();
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
